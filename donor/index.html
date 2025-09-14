@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons (heart and user) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+    .form-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+    gap: 20px; /* Space between columns */
+}
+
+.form-group {
+    flex: 1; /* Allows items to grow and shrink */
+    min-width: 250px; /* Minimum width for each column item */
+}
+
+
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding in width */
+    
+}
+
+.captcha-row {
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.captcha-image {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #a00;
+    padding: 5px 10px;
+
+}
+
+.captcha-input {
+    flex: none; /* Don't let it grow or shrink automatically */
+    width: 150px; /* Specific width for captcha input */
+   margin-left: 35%;
+
+}
+
+.banner{
+    background-color: #a00;
+    padding: 5px;
+    border-radius: 8px;
+    width: 105%;
+    margin-top: -20px;
+    margin-left: -20px;
+ 
+}
+.banner h1{
+    color: #fff;
+}
+button {
+    padding: 10px 20px;
+    background-color: #a00;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 45%;
+    margin-top: 3%;
+}
+</style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <img src="images/logo_bld-removebg-preview.png">
+        </div>
+        <ul class="navbar-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blood.html">Looking For Blood</a></li>
+            <li><a href="organ.html">Organ Donation</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="navbar-right">
+            <div class="search-box">
+                <input type="text" placeholder="Search">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            <div class="user-icon">
+                 <a href="login.html"><i class="fas fa-user"></i> </a><!-- User icon -->
+            </div>
+        </div>
+    </nav>
+    <div class="form-container">
+        <div class="banner">
+            <h1>Donor Signup</h1>
+        </div>
+    <form>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="name">Name*:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="age">Age*:</label>
+                <input type="text" id="age" name="age" required>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="gender">Gender*:</label>
+                <input type="text" id="gender" name="gender" required>
+            </div>
+            <div class="form-group">
+                <label for="father-name">Father Name*:</label>
+                <input type="text" id="father-name" name="father-name" required>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="mobile">Mobile*:</label>
+                <input type="text" id="mobile" name="mobile" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="state">State:</label>
+                <input type="text" id="state" name="state" required>
+            </div>
+            <div class="form-group">
+                <label for="district">District*:</label>
+                <input type="text" id="district" name="district" required>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="address">Address*:</label>
+                <input type="text" id="address" name="address" required>
+            </div>
+       
+            <div class="form-group">
+                <label for="pin-code">Pin-Code*:</label>
+                <input type="text" id="pin-code" name="pin-code" required>
+            </div>
+        </div>
+        <div class="form-row captcha-row">
+            <div class="captcha-image" id="captcha-text">AsWQr6g</div>
+           
+        </div>
+         <div class="form-group captcha-input">
+                <input type="text" id="captcha-input" name="captcha" placeholder="captcha">
+            </div>
+            <button type="button" onclick="validateCaptcha()" >Submit</button>
+    </form>
+</div>
+     <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Looking for Blood</a></li>
+                    <li><a href="#">Blood Availability</a></li>
+                    <li><a href="#">Blood Bank Directory</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Want to Donate Blood</a></li>
+                    <li><a href="#">Blood Donation Camps</a></li>
+                    <li><a href="#">Donor Login</a></li>
+                    <li><a href="#">About Blood Donation</a></li>
+                    <li><a href="#">Register VBD Camp</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Other Links</h4>
+                <ul>
+                    <li><a href="#">Blood Bank Login</a></li>
+                    <li><a href="#">Add your Blood Bank</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact-info">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</p>
+                <p><i class="fas fa-phone"></i> +91-869-011-0011</p>
+                <p><i class="fas fa-envelope"></i> bookingorgans@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2008-2025 Organs booking service. All Rights Reserved</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        function validateCaptcha() {
+    const captchaText = document.getElementById('captcha-text').innerText;
+    const captchaInput = document.getElementById('captcha-input').value;
+
+    if (captchaInput === captchaText) {
+        alert('Captcha validated successfully!');
+        // You can add form submission logic here
+    } else {
+        alert('Incorrect captcha. Please try again.');
+        // Optionally, regenerate captcha
+    }
+}
+    </script>
+</body>
+
+</html>

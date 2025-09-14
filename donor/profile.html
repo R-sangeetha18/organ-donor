@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons (heart and user) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+    .container1 {
+    display: flex;
+    background-color: #fff;
+    border-radius: 8px;
+
+    max-width: 1000px;
+    width: 100%;
+    overflow: hidden;
+    margin-left: 15%;
+}
+
+.form-section {
+    flex: 1;
+    padding: 40px;
+}
+
+.form-section h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.form-section p {
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.form-section label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: bold;
+}
+
+.form-section input[type="email"],
+.form-section input[type="password"],
+.form-section input[type="text"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.verification-button,
+.create-profile-button {
+    background-color: #d9534f; /* Red color */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+    width: auto; /* Adjust as needed */
+}
+
+.create-profile-button {
+    width: 100%;
+    margin-top: 30px;
+}
+
+.verification-button:hover,
+.create-profile-button:hover {
+    background-color: #c9302c;
+}
+
+.image-section {
+    flex: 0.7; /* Adjust ratio as needed */
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.image-section .slogan {
+    color: #d9534f;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.image-section img {
+    width: 250%;
+    height: 400px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Stacks the form and image sections vertically */
+        align-items: center; /* Centers the stacked items */
+    }
+
+    .form-section,
+    .image-section {
+        width: 100%; /* Makes each section take full width */
+        min-width: unset; /* Removes the minimum width constraint */
+    }
+
+    .image-section {
+        margin-top: 30px; /* Adds space above the image section when stacked */
+    }
+}
+</style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <img src="images/logo_bld-removebg-preview.png">
+        </div>
+        <ul class="navbar-links">
+            <li><a href="home.html" >Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blood.html">Looking For Blood</a></li>
+            <li><a href="organ.html">Organ Donation</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="navbar-right">
+            <div class="search-box">
+                <input type="text" placeholder="Search">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            <div class="user-icon">
+                <a href="login.html"><i class="fas fa-user"></i> </a><!-- User icon -->
+            </div>
+        </div>
+    </nav>
+  <h1 style="margin-left: 20%;margin-bottom: -1%;margin-top: 5%;">Donor Profile</h1>
+ <div class="container1">
+
+        <div class="form-section">
+            <h1>Please Enter Your Details</h1>
+            <p>The Email And Password Used To Create A Donor Profile For This App Will Also Automatically Become Your Website Appointment Login</p>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+            <button class="verification-button">Send Verification Code</button>
+
+            <label for="new-password">New Password</label>
+            <input type="password" id="new-password" name="new-password">
+
+            <label for="confirm-password">Confirm New Password</label>
+            <input type="password" id="confirm-password" name="confirm-password">
+
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" name="first-name">
+
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" name="last-name">
+
+            <label for="dob">Date Of Birth (Dd/Mm/Yyyy)</label>
+            <input type="text" id="dob" name="dob" placeholder="Dd/Mm/Yyyy">
+
+            <button class="create-profile-button">Create Profile</button>
+        </div>
+
+        <div class="image-section">
+           
+            <img src="images/heart_img-removebg-preview.png" alt="Healthy foods and heart representing blood donation">
+        </div>
+    </div>
+     <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Looking for Blood</a></li>
+                    <li><a href="#">Blood Availability</a></li>
+                    <li><a href="#">Blood Bank Directory</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Want to Donate Blood</a></li>
+                    <li><a href="#">Blood Donation Camps</a></li>
+                    <li><a href="#">Donor Login</a></li>
+                    <li><a href="#">About Blood Donation</a></li>
+                    <li><a href="#">Register VBD Camp</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Other Links</h4>
+                <ul>
+                    <li><a href="#">Blood Bank Login</a></li>
+                    <li><a href="#">Add your Blood Bank</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact-info">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</p>
+                <p><i class="fas fa-phone"></i> +91-869-011-0011</p>
+                <p><i class="fas fa-envelope"></i> bookingorgans@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2008-2025 Organs booking service. All Rights Reserved</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

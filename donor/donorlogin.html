@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons (heart and user) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+    .containers {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+    width: 900px;
+    box-sizing: border-box;
+    margin-left: 20%;
+    margin-top: 8%;
+    border: 2px solid #ccc;
+}
+
+h1 {
+    color: #333;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.form-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.login-box, .register-box {
+    padding: 20px;
+    border-radius: 5px;
+    flex: 1;
+}
+
+.login-box {
+    background-color: #f5f5f5;
+    width: 500px;
+    border: 2px solid #ccc;
+}
+
+.register-box {
+    background-color: #fff;
+  
+}
+
+h2 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+input[type="text"] {
+    width: calc(50% - 22px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #d93025; /* Red color from image */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: auto;
+}
+
+button:hover {
+    background-color: #c02b20;
+}
+
+.register-box ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.register-box li {
+    margin-bottom: 10px;
+    color: #666;
+    display: flex;
+    align-items: center;
+}
+
+.register-box li::before {
+    content: '✓'; /* Checkmark icon */
+    color: #28a745; /* Green color for checkmark */
+    margin-right: 8px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <img src="images/logo_bld-removebg-preview.png">
+        </div>
+        <ul class="navbar-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blood.html">Looking For Blood</a></li>
+            <li><a href="organ.html">Organ Donation</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="navbar-right">
+            <div class="search-box" >
+                <input type="text" placeholder="Search"style="width: 200px;">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            <div class="user-icon">
+                <a href="login.html"><i class="fas fa-user"></i> </a><!-- User icon -->
+            </div>
+        </div>
+    </nav>
+
+ <div class="containers">
+        <h1>Donor Login</h1>
+        <div class="form-section">
+            <div class="login-box">
+                <h2>Enter Mobile No. :</h2>
+                <input type="text" id="mobileNo" placeholder="Enter Mobile No">
+                <button id="generateOtpBtn">Generate OTP</button>
+            </div>
+            <div class="register-box">
+                <h2>Register Now</h2>
+                <ul>
+                    <li>View/Add Your Donations</li>
+                    <li>Update Your Profile</li>
+                    <li>Manage Your Account</li>
+                </ul>
+                <button id="registerNowBtn"><a href="index.html" style="text-decoration: none;color: #fff;">Register Now</a></button>
+            </div>
+        </div>
+    </div>
+     <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Looking for Blood</a></li>
+                    <li><a href="#">Blood Availability</a></li>
+                    <li><a href="#">Blood Bank Directory</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Want to Donate Blood</a></li>
+                    <li><a href="#">Blood Donation Camps</a></li>
+                    <li><a href="#">Donor Login</a></li>
+                    <li><a href="#">About Blood Donation</a></li>
+                    <li><a href="#">Register VBD Camp</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Other Links</h4>
+                <ul>
+                    <li><a href="#">Blood Bank Login</a></li>
+                    <li><a href="#">Add your Blood Bank</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact-info">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</p>
+                <p><i class="fas fa-phone"></i> +91-869-011-0011</p>
+                <p><i class="fas fa-envelope"></i> bookingorgans@gmail.com</p>
+            </div>
+        </div>
+       
+        <div class="footer-bottom">
+            <p>&copy; 2008-2025 Organs booking service. All Rights Reserved</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+    const generateOtpBtn = document.getElementById('generateOtpBtn');
+    const registerNowBtn = document.getElementById('registerNowBtn');
+    const mobileNoInput = document.getElementById('mobileNo');
+
+    generateOtpBtn.addEventListener('click', () => {
+        const mobileNumber = mobileNoInput.value;
+        if (mobileNumber) {
+            alert(`OTP generation requested for mobile number: ${mobileNumber}`);
+            // In a real application, an API call would be made here to send an OTP
+        } else {
+            alert('Please enter a mobile number.');
+        }
+    });
+
+    registerNowBtn.addEventListener('click', () => {
+        alert('Navigating to registration page...');
+        // In a real application, this would redirect to a registration form
+    });
+});
+    </script>
+</body>
+
+</html>

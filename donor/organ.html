@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons (heart and user) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+    body{
+        background-color: #ffe6e6;
+    }
+    .container1 {
+    text-align: center;
+    padding: 20px;
+    
+}
+
+h1 {
+    color: #cc0000; /* Red color for the heading */
+    font-size: 2.5em; /* Large font size for emphasis */
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #333333; /* Dark grey for the paragraph text */
+    font-size: 1.2em; /* Readable font size for the paragraph */
+    line-height: 1.5;
+}
+.container2 {
+    display: flex; /* Makes the container a flex container */
+    align-items: center; /* Vertically centers items within the container */
+    gap: 20px; /* Adds space between the image and text sections */
+    padding: 20px;
+    max-width: 1400px; /* Limits the container's width */
+    margin: 0 auto; /* Centers the container horizontally */
+    
+    background-color: #fff;
+}
+
+.image-section {
+    flex: 1; /* Allows the image section to grow and shrink, taking up available space */
+    min-width: 200px; /* Prevents the image from becoming too small */
+}
+
+.image-section img {
+    max-width: 100%; /* Ensures the image scales down within its container */
+    height: auto; /* Maintains the image's aspect ratio */
+    display: block; /* Removes extra space below the image */
+}
+
+.text-section {
+    flex: 2; /* Gives the text section more space relative to the image section */
+    padding: 0 15px; /* Adds some internal padding */
+}
+
+.text-section h1 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+.text-section p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.text-section ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+.text-section li {
+    margin-bottom: 5px;
+}
+
+/* Optional: Basic responsiveness for smaller screens */
+@media (max-width: 768px) {
+    .container2 {
+        flex-direction: column; /* Stacks items vertically on smaller screens */
+        align-items: flex-start; /* Aligns items to the start when stacked */
+    }
+    .image-section, .text-section {
+        width: 100%; /* Makes both sections take full width when stacked */
+        padding: 0;
+        margin-bottom: 15px; /* Adds space between stacked sections */
+    }
+} .container3 {
+            text-align: center;
+            padding: 20px;
+            max-width: 1400px; /* Limits the width of the content for better readability */
+            line-height: 1.6;
+        
+        }
+        .container4 {
+            display: flex;
+            flex-wrap: wrap; /* Allows columns to stack on smaller screens */
+            max-width: 1300px;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            gap: 30px; /* Space between the text and image columns */
+       margin-left: 5%;
+        }
+
+        .text-content {
+            flex: 2; /* Takes up 2 parts of available space */
+            min-width: 200px; /* Minimum width for text before wrapping */
+        }
+
+        .image-placeholder {
+            flex: 1; /* Takes up 1 part of available space */
+            min-width: 200px; /* Minimum width for image before wrapping */
+            background-color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 400px; /* Example height, adjust as needed */
+            border-radius: 4px;
+            color: #666;
+            font-size: 1.2em;
+            text-align: center;
+        }
+          @media (max-width: 768px) {
+            .container4 {
+                flex-direction: column; /* Stack columns vertically */
+            }
+            .image-placeholder {
+                height: 250px; /* Adjust height for smaller screens */
+            }
+        }
+        .faq-container {
+    width: 80%;
+    max-width: 1400px;
+    background-color: #ffe6e6; /* Pinkish background for the main container */
+    padding: 30px;
+    border-radius: 8px;
+   margin-left: 5%;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+
+.faq-item {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.faq-question {
+    color: #cc0000; /* Red color for questions */
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.faq-answer {
+    color: #555;
+    font-size: 1em;
+    line-height: 1.6;
+}
+.container6 {
+    display: flex;
+    justify-content: space-between; /* Distribute space between columns */
+    padding: 20px; /* Add some padding around the whole container */
+    max-width: 1200px; /* Optional: Set a max-width for better readability */
+    margin: 0 auto; /* Center the container */
+    flex-wrap: wrap; /* Allow columns to wrap on smaller screens */
+    background-color: #fff;
+}
+
+.column {
+    flex: 1; /* Each column takes equal available space */
+    padding: 15px;
+    margin: 10px; /* Add some margin between columns */
+
+    border-radius: 5px; /* Rounded corners for columns */
+   
+}
+
+/* Specific styling for the booking section input and button */
+.booking-section {
+    min-width: 600px; /* Ensure booking section doesn't get too small */
+}
+
+.input-group {
+    display: flex;
+    margin-top: 15px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 10px;
+    background-color: #e0e0e0;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px; /* Rounded left corners */
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+}
+
+.input-group button {
+    background-color: #e50000; /* Red button */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 4px 4px 0; /* Rounded right corners */
+    cursor: pointer;
+    font-size: 16px;
+    white-space: nowrap; /* Prevent button text from wrapping */
+}
+
+.input-group button:hover {
+    background-color: #c40000; /* Darker red on hover */
+}
+
+/* Styling for links */
+.quiz-link, .login-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #333; /* Red link color */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.quiz-link:hover, .login-link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Stack columns vertically on smaller screens */
+        align-items: center; /* Center columns when stacked */
+    }
+
+    .column {
+        width: 90%; /* Adjust width for stacked columns */
+        margin-bottom: 20px;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    .input-group input,
+    .input-group button {
+        width: 100%;
+        border-radius: 4px;
+        margin-bottom: 5px;
+    }
+}
+ 
+</style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <img src="images/logo_bld-removebg-preview.png">
+        </div>
+        <ul class="navbar-links">
+            <li><a href="home.html" >Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blood.html">Looking For Blood</a></li>
+            <li><a href="organ.html"class="active">Organ Donation</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="navbar-right">
+            <div class="search-box">
+                <input type="text" placeholder="Search">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            <div class="user-icon">
+                <a href="login.html"><i class="fas fa-user"></i> </a><!-- User icon -->
+            </div>
+        </div>
+    </nav>
+
+<div class="container1">
+        <h1>Ways To Donate Tissues And Organs</h1>
+        <p>Organ Transplants Can Be Life-Saving And Can Dramatically Improve The Quality Of Life For People Who Receive Them.</p>
+    </div>
+    <div class="container2">
+        <div class="image-section">
+            <img src="images/hip-bone.jpg" alt="Description of the image">
+        </div>
+        <div class="text-section">
+            <h1>Register To Become A Hip Bone Donor</h1>
+            <p>To Become A Hip Bone Donor, You Must:</p>
+            <ul>
+                <li>Be Over 18 Years Old</li>
+                <li>Be Free Of Cancer For The Last Five Years</li>
+                <li>Meet The Additional Criteria Presented in Your Health Assessment With One Of Our Friendly Team.</li>
+            </ul>
+        </div>
+    </div>
+      <div class="container3">
+        <h1 style="color: #333333;">How Do I Donate?</h1>
+        <p>Bone Donor Health Assessment Hours Are Monday To Friday From 10:00 Am To 6:30 Pm. Please Allow Up To 30 Minutes To Complete The Health Assessment Over The Phone. If You're Eligible To Donate We Will Send You And Your Surgeon A Letter To Confirm This.</p>
+        <p>To View The Questions That Will Be Asked - <a href="#" style="color: #333333;">Click Here</a>.</p>
+        <p>Additional Information Can Be Found In <a href="#" style="color: #333333;">This Leaflet</a>.</p>
+        <p>Contact Us On 0800 2DONATE (0800 236 628). Or Email Us On <a href="#" style="color: #333333;">Bonedonors@Nzblood.Co.Nz</a>.</p>
+    </div>
+      <div class="container4">
+        <div class="text-content">
+            <h1 style="color: #333333;">Become An Organ Donor</h1>
+            <p>Organ Transplants Can Be Life-Saving And Can Dramatically Improve The Quality Of Life For People Who Receive Them. In New Zealand It Is Possible To Donate Your Heart, Lungs, Liver, Kidney And Pancreas Following Your Death To Help Someone Who Is Very Ill Or Dying.</p>
+            <p>Organ Donation Is Only Possible When A Person Is On A Ventilator (Breathing Machine) In An Intensive Care Unit (ICU), Usually With Severe Brain Damage. Less Than 1% Of All Deaths Happen This Way.</p>
+            <p>If You Want To Be An Organ Or Tissue Donor In The Event Of Your Death, Have A Conversation With Your Family, Whānau Or Those People Closest To You And Let Them Know.</p>
+            <p>For More Information About Organ Donation Visit <a href="#" style="color: #333333;">Www.Donor.Co.Nz</a> Or Phone 0800 4 DONOR.</p>
+        </div>
+        <div class="image-placeholder">
+          <img src="images/istockphoto-1439788224-612x612.jpg" style="width: 420px;height: 400px;">
+        </div>
+    </div>
+    <div class="faq-container">
+        <h1>Frequently Asked Questions about Organ Donation</h1>
+
+        <div class="faq-item">
+            <h3 class="faq-question">Can I register to become an organ donor?</h3>
+            <p class="faq-answer">
+                When applying for or renewing your driver licence, it is possible to tick a box and have 'DONOR' printed on your licence. However, this is only an indication of your interest in being an organ or tissue donor, it is not an official organ donation register.
+                The most important thing you can do is have a conversation about donation with your family, whānau or those people closest to you and let them know your wishes. If you are ever in a situation where donation is possible, doctors will discuss donation with your family and ask your family about your wishes.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3 class="faq-question">If I become an organ donor, will I have to donate everything?</h3>
+            <!-- No answer content visible in the image for this question, so keep it empty or add a placeholder -->
+            <p class="faq-answer"></p>
+        </div>
+
+        <div class="faq-item">
+            <h3 class="faq-question">Am I too old to be an organ donor?</h3>
+            <!-- No answer content visible in the image for this question, so keep it empty or add a placeholder -->
+            <p class="faq-answer"></p>
+        </div>
+    </div>
+    <div class="container6">
+    <div class="column booking-section">
+        <h2>Book now to donate</h2>
+        <p>or contact us online or call us on 0800 448 325</p>
+        <div class="input-group">
+            <input type="text" placeholder="Search address or unicde">
+            <button>Start Booking</button>
+        </div>
+    </div>
+    <div class="column eligibility-section">
+        <h3>Are you eligible?</h3>
+        <p>Before you book an appointment, you'll need to check if you're able to donate first by taking this basic eligibility quiz. You'll be asked additional questions in person on the day of your donation.</p>
+        <a href="#" class="quiz-link"><i class="fas fa-arrow-right"></i>Take the eligibility quiz</a>
+    </div>
+    <div class="column donor-portal-section">
+        <h3>My Donor Portal</h3>
+        <p>Have you already created a donor profile on our website or on our NZBS app? Log in here to manage your donations.</p>
+        <a href="#" class="login-link"><i class="fas fa-arrow-right"></i>Log in now.</a>
+    </div>
+</div>
+      <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Looking for Blood</a></li>
+                    <li><a href="#">Blood Availability</a></li>
+                    <li><a href="#">Blood Bank Directory</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Want to Donate Blood</a></li>
+                    <li><a href="#">Blood Donation Camps</a></li>
+                    <li><a href="#">Donor Login</a></li>
+                    <li><a href="#">About Blood Donation</a></li>
+                    <li><a href="#">Register VBD Camp</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Other Links</h4>
+                <ul>
+                    <li><a href="#">Blood Bank Login</a></li>
+                    <li><a href="#">Add your Blood Bank</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact-info">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</p>
+                <p><i class="fas fa-phone"></i> +91-869-011-0011</p>
+                <p><i class="fas fa-envelope"></i> bookingorgans@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2008-2025 Organs booking service. All Rights Reserved</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

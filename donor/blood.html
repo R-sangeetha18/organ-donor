@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons (heart and user) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+    .containers {
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+
+.hero-banner {
+    background-color:  #ffe6e6; /* Light pinkish background */
+    background-image: url('images/blood\ bg3.jpg'); /* Replace with actual image path */
+    background-size: cover;
+    background-position: right center;
+
+    padding: 80px 0;
+    display: flex;
+    align-items: center;
+    min-height: 300px; /* Adjust as needed */
+}
+
+.hero-content {
+    flex: 1;
+    text-align: left;
+    
+   
+}
+
+.hero-content h1 {
+    font-size: 3em;
+    color: #c00; /* Red color for "ALL ABOUT BLOOD" */
+    margin-bottom: 20px;
+    margin-left: -300%;
+}
+
+.button {
+    display: inline-block;
+    background-color: #c00; /* Red button */
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+     margin-left: -300%;
+}
+
+.button:hover {
+    background-color: #a00;
+}
+
+.info-section {
+   background-color:  #ffe6e6; 
+    padding: 40px 0;
+    text-align: center;
+    color: #555;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.info-section p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #a00;
+    font-size: larger;
+     
+       
+}
+.main-container {
+    display: grid;
+    /* Defines two columns: one for the image and one for the cards */
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffe6e6;
+    border-radius: 10px;
+    
+}
+
+.image-area img {
+    width: 150%;
+    height: 600px;
+    display: block; /* Removes extra space below the image */
+    border-radius: 8px;
+}
+
+.cards-area {
+    display: grid;
+    /* Creates a 2x2 grid for the cards */
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+    margin-left: 25%;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    height: 200px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+/* Optional: Make layout responsive for smaller screens */
+@media (max-width: 768px) {
+    .main-container {
+        /* On small screens, stack the image on top of the cards */
+        grid-template-columns: 1fr;
+    }
+    
+    .cards-area {
+        /* Cards will still be in a 2x2 grid on medium screens */
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .cards-area {
+        /* On very small screens, stack cards vertically */
+        grid-template-columns: 1fr;
+    }
+}
+.container2 {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align to the top */
+    padding: 20px;
+  
+       background-color: #ffe6e6; /* Light background for the overall page */
+}
+.left-panel {
+    background-color: white; /* Optional: background for the panel if the image doesn't fill it entirely */
+    padding: 20px; /* Optional: padding around the image */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex: 1; /* Allows it to grow and shrink if part of a flex container */
+    max-width: 600px; /* Adjust as needed */
+    display: flex; /* To center the image if it's smaller than the panel */
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.compatibility-image {
+    max-width: 80%; /* Ensures the image scales down if the panel is smaller */
+    height: 500px; /* Maintains aspect ratio */
+    display: block; /* Removes extra space below the image */
+}
+.right-panel {
+    background-color: #dc3545; /* Red background for text panel */
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex: 1; /* Allows it to grow and shrink */
+    max-width: 50%; /* Adjust as needed */
+    height: 480px;
+}
+
+.right-panel h2 {
+    color: white;
+    margin-top: 0;
+    text-align: center;
+}
+
+.right-panel p {
+    line-height: 1.8;
+    
+}
+ .container3 {
+            background-color: #ffe6e6; /* Same as body for a seamless look */
+            padding: 30px;
+            max-width: 1600px; /* Adjust as needed for width */
+            margin: auto; /* Centers the container horizontally */
+            text-align: center; /* Centers all inline content within the container */
+            color: #333; /* Darker text color for readability */
+            margin-bottom: -80px;
+        }
+
+        h1 {
+            font-size: 2em; /* Larger font size for the main heading */
+            font-weight: bold;
+           
+        }
+
+        h2 {
+            font-size: 1.4em; /* Slightly larger for subheadings */
+            font-weight: bold;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.4em;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+
+        p:last-of-type {
+            margin-bottom: 0; /* Remove bottom margin for the last paragraph */
+        }
+         #openModalBtn {
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .modal {
+        display: none; /* Hidden by default */
+        position: fixed; /* Stay in place */
+        z-index: 1; /* Sit on top */
+        left: 32%;
+        top: -30%;
+        width: 100%; /* Full width */
+        height: 100%; /* Full height */
+        overflow: auto; /* Enable scroll if needed */
+     
+        justify-content: center;
+        align-items: center;
+    }
+
+    .modal-content {
+        background-color: #fefefe;
+        margin: auto;
+        padding: 20px;
+        border: 1px solid #888;
+        width: 80%; /* Could be more or less, depending on screen size */
+        max-width: 500px;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+        position: relative;
+        text-align: center;
+    }
+
+    .close-btn {
+        color: #aaa;
+        float: right;
+        font-size: 28px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .close-btn:hover,
+    .close-btn:focus {
+        color: black;
+        text-decoration: none;
+        cursor: pointer;
+    }
+
+    .age-options {
+        margin: 20px 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .age-btn {
+        padding: 10px 15px;
+        border: 1px solid #ccc;
+        background-color: #fff;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    .age-btn.selected {
+        background-color: #d9534f; /* Red color for selected option */
+        color: white;
+        border-color: #d9534f;
+    }
+</style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <img src="images/logo_bld-removebg-preview.png">
+        </div>
+        <ul class="navbar-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blood.html" class="active">Looking For Blood</a></li>
+            <li><a href="organ.html">Organ Donation</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="navbar-right">
+            <div class="search-box">
+                <input type="text" placeholder="Search">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            <div class="user-icon">
+                 <a href="login.html"><i class="fas fa-user"></i></a> <!-- User icon -->
+            </div>
+        </div>
+    </nav>
+ <header class="hero-banner">
+        <div class="containers">
+            <div class="hero-content">
+                <h1>ALL</h1><h1>ABOUT </h1> <h1>Blood</h1>
+                <a href="#" class="button" id="openModalBtn">Am I Eligible?</a>
+            </div>
+            <div class="hero-image">
+                <!-- Image of doctor and blood bag would go here, possibly as a background image in CSS -->
+            </div>
+        </div>
+    </header>
+ <div id="ageModal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h2>How Old Are You?</h2>
+                <div class="age-options">
+                    <button class="age-btn">Under 16</button>
+                    <button class="age-btn">16-24 Years</button>
+                    <button class="age-btn selected">24-70 Years</button>
+                    <button class="age-btn">Over 71 Years</button>
+                </div>
+                <p>To Donate Plasma You Must Weigh 50 Kg Or More And Be 150 Cm Or Taller. To Check If You Can Donate Blood Click The Button Below.</p>
+                <button>Check if you can donate blood</button>
+            </div>
+        </div>
+    <section class="info-section">
+        <div class="containers">
+            <p>The Need For Blood Is Constant, And Because There's No Substitute For Blood, New Zealand Relies On The Generosity Of Everyday Heroes Like You To Make Sure There's Enough Available For Those Who Need It.</p>
+        </div>
+    </section>
+    <div class="main-container">
+        <div class="image-area">
+            <img src="images/240_F_282277676_2niQsgyrtiRBzfysFtp8JolVTtLUDS06.jpg" alt="Placeholder Image">
+        </div>
+        <div class="cards-area">
+            <div class="card">
+                <h3>Red Blood Cells</h3>
+                <p>Red Blood Cells Carry<br>
+                Oxygen Through The Body.<br>
+                <p>Red Blood Cells Must Be<br>
+                Transfused Within 35 Days.</p>
+            </div>
+            <div class="card">
+                <h3>WHite Blood Cells</h3>
+                <p>White Blood Cells Help<br>
+                Defend The Body From<br>
+                Diseases And Foreign<br>
+                Matter.</p>
+                <p>White Blood Cells Last 24 <br>
+                Hours.</p>
+            </div>
+            <div class="card">
+                <h3>Platelets</h3>
+                <p>Platelets Have Unique<br>
+                Blood Clotting Properties.</p>
+                <p>Platelets Must Be<br>
+                Transfused Within 7 Days</p>
+            </div>
+            <div class="card">
+                <h3>Plasma</h3>
+                <p>Plasma Makes Up Over Half <br>
+                The Volume Of Blood And Is<br>
+                Packed Full of Proteins And<br>
+                Antibodies.</p>
+                <p>Plasma Can Be Frozen For<br> Up To 2 Years Or Made Into <br>11 Lifesaving Products</p>
+            </div>
+        </div>
+    </div>
+    <div class="container2">
+        <div class="left-panel">
+    <img src="images/Giver-Receiver-Chart__ScaleMaxWidthWzcwMF0.png" alt="Blood Type Compatibility Chart" class="compatibility-image">
+</div>
+  <div class="right-panel">
+            <h2>Why Your Blood Group Is Important</h2>
+            <p>Did You Know We Have Two Main Blood Group Systems Which Help Decide Who Gets Your Blood? The ABO System And The Rh(D) Type.</p>
+            <p>The Combination Of These Two Systems Give Us The Eight Commonly-Known Blood Types: A+, A-, B+, B-, O+, O-, AB+, AB-.</p>
+            <p>Knowing The Right Blood Type To Give A Patient Can Prevent Complications Following A Blood Transfusion For Doctors And Surgeons.</p>
+            <p>Do You Know What Blood Type You Are? Check Out The Givers/Receivers Chart To See Who You're Compatible With..</p>
+        </div>
+    </div>
+    <div class="container3">
+              <h1>What's my type?</h1>
+        <p>Your blood type is inherited from your biological parents, similar to how your hair and eye colour are <br>determined. It all comes down to genetics!</p>
+        
+        <h2>ABO Blood Group System</h2>
+        <p>A and B genes, within the ABO system, are co-dominant, meaning that they will be expressed wherever the <br>gene is present. However, the O gene will only be expressed in the absence of an A or B gene.</p>
+        
+        <h2>Rh(D) Blood Group System</h2>
+        <p>The Rh(D) gene is also dominant and will be expressed if inherited from either parent. If you do not carry the <br>Rh(D) gene you will be Rh(D) negative.</p>
+    </div>
+      <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Looking for Blood</a></li>
+                    <li><a href="#">Blood Availability</a></li>
+                    <li><a href="#">Blood Bank Directory</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Want to Donate Blood</a></li>
+                    <li><a href="#">Blood Donation Camps</a></li>
+                    <li><a href="#">Donor Login</a></li>
+                    <li><a href="#">About Blood Donation</a></li>
+                    <li><a href="#">Register VBD Camp</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Other Links</h4>
+                <ul>
+                    <li><a href="#">Blood Bank Login</a></li>
+                    <li><a href="#">Add your Blood Bank</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact-info">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</p>
+                <p><i class="fas fa-phone"></i> +91-869-011-0011</p>
+                <p><i class="fas fa-envelope"></i> bookingorgans@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2008-2025 Organs booking service. All Rights Reserved</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script>
+            const openModalBtn = document.getElementById('openModalBtn');
+    const ageModal = document.getElementById('ageModal');
+    const closeBtn = document.querySelector('.close-btn');
+
+    // When the user clicks the button, open the modal
+    openModalBtn.onclick = function() {
+        ageModal.style.display = 'flex'; // Use flex to center content
+    }
+
+    // When the user clicks on <span> (x), close the modal
+    closeBtn.onclick = function() {
+        ageModal.style.display = 'none';
+    }
+
+    // When the user clicks anywhere outside of the modal, close it
+    window.onclick = function(event) {
+        if (event.target == ageModal) {
+            ageModal.style.display = 'none';
+        }
+    }
+    </script>
+</body>
+
+</html>
